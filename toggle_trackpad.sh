@@ -1,6 +1,7 @@
 #!/bin/bash
 
 # Toggle file to track state
+# Synced to Github/Scrips on 2025-09-14
 STATE_FILE="/tmp/touchpad_disabled"
 
 if [ -f "$STATE_FILE" ]; then
